@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binita Acharya | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#home" class="logo">B<span>A</span></a>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#tools">Tools</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn header-btn">Contact Me</a>
+    <button class="menu" id="menu" aria-label="Toggle menu">&#9776;</button>
+  </header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="panel"></div>
+
+  <div class="hero-text">
+    <h1>
+      <span class="hi">Hi, I'm</span>
+      <span class="name">Binita Acharya</span>
+    </h1>
+    <p class="role">Computer Engineering Student | AWS Certified Cloud Practitioner | Web Developer</p>
+    <div class="btns">
+      <a href="#projects" class="btn">View My Projects</a>
+      <a href="#about" class="btn">Learn More About Me</a>
+    </div>
+  </div>
+
+  <div class="photo-wrap">
+    <img src="images/photo.jpg" alt="Binita Acharya">
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="title">My <em>Projects</em></h2>
+    <div class="grid projects">
+      <div class="card">
+        <div class="thumb">Project One</div>
+        <h3>Project One</h3>
+        <p>Short description of your first project.</p>
+        <a class="btn" href="https://github.com/YOUR-USERNAME/project-one" target="_blank" rel="noopener">View Project</a>
+      </div>
+      <div class="card">
+        <div class="thumb t2">Project Two</div>
+        <h3>Project Two</h3>
+        <p>Short description of your second project.</p>
+        <a class="btn" href="https://github.com/YOUR-USERNAME/project-two" target="_blank" rel="noopener">View Project</a>
+      </div>
+      <div class="card">
+        <div class="thumb t3">Project Three</div>
+        <h3>Project Three</h3>
+        <p>Short description of your third project.</p>
+        <a class="btn" href="https://github.com/YOUR-USERNAME/project-three" target="_blank" rel="noopener">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+  <section id="skills">
+    <h2 class="title">Technical <em>Skills</em></h2>
+    <div class="grid skills">
+      <div class="card">
+        <div class="skill-icon">&#9729;</div>
+        <h3>Cloud Computing</h3>
+        <div class="tags"><span>AWS</span><span>EC2</span><span>S3</span><span>VPC</span><span>IAM</span></div>
+      </div>
+      <div class="card">
+        <div class="skill-icon">&lt;/&gt;</div>
+        <h3>Programming</h3>
+        <div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span></div>
+      </div>
+      <div class="card">
+        <div class="skill-icon">&#9000;</div>
+        <h3>Web Development</h3>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span></div>
+      </div>
+      <div class="card">
+        <div class="skill-icon">&#9881;</div>
+        <h3>Core Concepts</h3>
+        <div class="tags"><span>Networking</span><span>Linux</span><span>Cloud Infrastructure</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS & PLATFORMS -->
+  <section id="tools">
+    <h2 class="title">Tools &amp; <em>Platforms</em></h2>
+    <p class="subtitle">Applications and platforms I use to develop and manage projects.</p>
+    <div class="tools-list">
+      <span>Git</span>
+      <span>GitHub</span>
+      <span>VS Code</span>
+      <span>Postman</span>
+      <span>MongoDB</span>
+      <span>AWS Management Console</span>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates">
+    <h2 class="title">My <em>Certificates</em></h2>
+    <p class="subtitle">Click a certificate to view it.</p>
+    <div class="grid certs">
+      <button class="card cert" data-img="images/certificates/mern-certificate.jpg" data-title="MERN Stack Certificate">
+        <div class="skill-icon">&#127891;</div>
+        <h3>MERN</h3>
+        <p>MongoDB, Express, React, Node.js</p>
+        <span class="btn">View Certificate</span>
+      </button>
+      <button class="card cert" data-img="images/certificates/aws-cloud-practitioner.jpg" data-title="AWS Certified Cloud Practitioner">
+        <div class="skill-icon">&#127891;</div>
+        <h3>AWS Cloud Practitioner</h3>
+        <p>Amazon Web Services</p>
+        <span class="btn">View Certificate</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="title">About <em>Me</em></h2>
+    <div class="about">
+      <p class="lead">I'm a Computer Engineering student and AWS Certified Cloud Practitioner with an interest in cloud computing and software development.</p>
+      <p>I enjoy exploring how applications are developed, deployed, and maintained using modern technologies. Through hands-on projects and practical labs, I'm building my knowledge of AWS services, cloud infrastructure, and web development.</p>
+      <p>I'm currently focused on gaining practical experience, developing real-world projects, and expanding my skills in cloud technologies.</p>
+      <p>My goal is to build reliable, scalable solutions while continuously learning and growing in the cloud computing field.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="title">Contact <em>Me</em></h2>
+    <!-- For real delivery, replace the action with your Formspree link -->
+    <form action="mailto:binitaa2061@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <a href="#home" class="logo">B<span>A</span></a>
+    <div class="links">
+      <a href="mailto:binitaa2061@gmail.com">binitaa2061@gmail.com</a>
+      <a href="https://github.com/binitaa2061" target="_blank" rel="noopener">GitHub: binitaa2061</a>
+      <a href="https://linkedin.com/in/binitaa2061" target="_blank" rel="noopener">LinkedIn: Binita Acharya</a>
+    </div>
+    <div>Created by Binita Acharya<br>All Rights Reserved &copy; 2026</div>
+  </footer>
+
+  <!-- Certificate viewer -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box">
+      <button class="close" id="close" aria-label="Close">&times;</button>
+      <h3 id="modal-title"></h3>
+      <img id="modal-img" src="" alt="Certificate">
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
